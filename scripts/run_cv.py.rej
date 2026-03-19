@@ -1,0 +1,13 @@
+--- march_mania_2026/scripts/run_cv.py	2026-03-13 13:56:01.000000000 +0000
++++ march_mania_2026/scripts/run_cv.py	2026-03-15 16:53:06.903137500 +0000
+@@ -5,8 +5,8 @@
+ import json
+ import pandas as pd
+ 
+-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+-sys.path.append(str(PROJECT_ROOT))
++SCRIPT_DIR = Path(__file__).resolve().parent
++sys.path.insert(0, str(SCRIPT_DIR))
+ 
+ from mania2026.validation import season_group_cv, search_best_postprocess, per_season_ensemble_scores
+ from mania2026.config import FEATURE_DIR, REPORT_DIR, CV_RECENT_N
